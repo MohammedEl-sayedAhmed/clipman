@@ -1,17 +1,17 @@
 {
   "_comment": "Refreshed daily by .github/workflows/refresh-stats.yml onto the stats branch. docs/index.html reads it from raw.githubusercontent.com, because the browser cannot read PyPI stats or extensions.gnome.org directly (no CORS).",
-  "updated_at": "2026-12-05T15:25:31Z",
+  "updated_at": "2026-12-06T15:27:32Z",
   "pypi": {
     "package": "clipman-clipboard",
-    "last_day": 0,
-    "last_week": 10,
+    "last_day": 2,
+    "last_week": 11,
     "last_month": 116,
     "source": "https://pypistats.org/api/packages/clipman-clipboard/recent"
   },
   "gnome": {
     "extension_id": 9407,
     "uuid": "clipman@clipman.com",
-    "downloads": 9606,
+    "downloads": 9630,
     "source": "https://extensions.gnome.org/extension-info/?pk=9407"
   }
 }
