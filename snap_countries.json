@@ -1,7 +1,7 @@
 {
   "_comment": "Snap Store devices by country, written by scripts/refresh_stats.py (refresh-stats workflow).",
   "date": "2026-12-07",
-  "since": "2025-12-07",
+  "since": "2025-12-08",
   "devices": 244,
   "territories": 66,
   "territories_year": 104,
